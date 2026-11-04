@@ -1,0 +1,630 @@
+@import url(https://db.onlinewebfonts.com/c/42470b72e1438d561b81bd6527debde9?family=MilanTypeRev+Regular);
+
+html {
+  font-family: "MilanTypeRev Regular";
+}
+body {
+  font-family: "MilanTypeRev Regular";
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+} */
+
+.flex {
+  display: flex;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 
+ global styles
+*/
+
+/* .container {
+  padding: 0 20px;
+  background: #f5f5f5;
+}
+
+.container header {
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.2);
+}
+.container header ul {
+  height: 100%;
+  padding: 0;
+}
+
+.container header ul li {
+  list-style: none;
+  height: 100%;
+  align-items: center;
+  opacity: 0.7;
+  transition: opacity 0.2s ease-in;
+  cursor: pointer;
+}
+
+.container header ul li a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+}
+
+.container header ul li:hover {
+  opacity: 1;
+}
+
+.container header .userIcon {
+  height: 30px;
+}
+
+.container header .userIcon button {
+  background-color: rgb(213, 0, 0);
+  align-items: center;
+  text-transform: uppercase;
+  color: white;
+  font-weight: bold;
+  font-size: 11px;
+  cursor: pointer;
+  line-height: 1;
+  border-radius: 2px;
+  border: 2px solid transparent;
+  display: flex;
+  justify-content: center;
+  /* width: 10vw; */
+/* height: inherit;
+  transition: 0.3s;
+} */
+
+/* .container header .userIcon button span {
+  margin-left: 10px;
+}
+
+.ham-menu {
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.ham-menu span {
+  width: 18px;
+  height: 2px;
+  background: black;
+}
+
+.ham-menu span:nth-child(2) {
+  width: 26px;
+}
+
+.ham-menu span:not(:last-child) {
+  margin-bottom: 3px;
+}
+
+.ham-menu span:last-child {
+  height: 3px;
+}
+
+header .menu {
+  height: 100%;
+  align-items: center;
+}  */
+
+/* Base container styling */
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Responsive container breakpoints */
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+header {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Header styling */
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  position: relative;
+}
+
+/* Navigation menu list */
+header .container ul {
+  display: flex;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  header .container ul.flex {
+    padding-top: 20px;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+  header .container ul.flex:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0.85;
+  }
+
+  header .container ul.flex.hidden {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  header .container ul.flex a {
+    width: 100%;
+    padding: 15px 5px;
+    color: rebeccapurple;
+    border-top: 1px red solid;
+    color: #fff;
+  }
+}
+
+/* Navigation list items */
+header .container ul li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  opacity: 0.7;
+  transition: opacity 0.2s ease-in;
+  cursor: pointer;
+}
+
+/* Link styling */
+header .container ul li a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+}
+
+/* Hover effect */
+header .container ul li:hover {
+  opacity: 1;
+}
+
+/* User icon area */
+header .container .userIcon {
+  height: 30px;
+  display: flex;
+  align-items: center;
+}
+
+/* User button styling */
+header .container .userIcon button {
+  background-color: rgb(213, 0, 0);
+  align-items: center;
+  text-transform: uppercase;
+  color: white;
+  font-weight: bold;
+  font-size: 11px;
+  cursor: pointer;
+  line-height: 1;
+  border-radius: 2px;
+  border: 2px solid transparent;
+  display: flex;
+  justify-content: center;
+  height: 100%;
+  transition: 0.3s;
+  padding: 0 10px;
+}
+
+/* Optional icon spacing */
+header .container .userIcon button span {
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+  header .container .userIcon button span {
+    display: none;
+  }
+}
+
+/* Hamburger menu icon */
+.ham-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.ham-menu.hidden {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .ham-menu.hidden {
+    display: flex;
+  }
+}
+
+.ham-menu span {
+  width: 18px;
+  height: 2px;
+  background: black;
+}
+
+.ham-menu span:nth-child(2) {
+  width: 26px;
+}
+
+.ham-menu span:not(:last-child) {
+  margin-bottom: 3px;
+}
+
+.ham-menu span:last-child {
+  height: 3px;
+}
+
+/* Menu container (if used) */
+header .menu {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .ham-menu-mob {
+    display: flex;
+    /* position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    height: auto; */
+  }
+}
+
+.landing {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+@media (max-width: 576px) {
+  .landing {
+    margin-top: 0;
+  }
+}
+
+.landing .carousel-indicators button {
+  width: 5px;
+  height: 5px;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  margin-right: 5px;
+}
+
+.landing .carousel-item {
+  position: relative;
+}
+
+.landing .carousel-item::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  right: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0) 0%, rgb(0, 0, 0) 100%);
+}
+
+.landing .carousel-caption {
+  position: absolute;
+  right: 15%;
+  bottom: 0.2rem;
+  left: 15%;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+  .landing .carousel-caption h5 {
+    font-size: 1rem;
+  }
+
+  .landing .carousel-caption p {
+    font-size: 0.7rem;
+    margin-bottom: 0.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .landing .container {
+    padding: 0;
+  }
+}
+
+@media (min-width: 576px) {
+  .landing .container h5 {
+    font-size: 1 rem;
+  }
+}
+
+/* Player styling */
+
+.player {
+  list-style: none;
+  background: url(../src/assets/player-background.png);
+  background-size: cover;
+  margin: 0px 20px 20px 0px;
+  color: rgb(255, 255, 255);
+  width: 220px;
+  height: 300px;
+  position: relative;
+}
+
+.player::before {
+  content: "";
+  position: absolute;
+  z-index: 10;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0) 44%, rgb(0, 0, 0) 84%);
+}
+
+.player .player-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.player .player-img img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.player .player-info {
+  position: absolute;
+  top: 192px;
+  left: 20px;
+  z-index: 15;
+  color: rgb(255, 255, 255);
+}
+
+.player .player-info h3 {
+  display: flex;
+  flex-direction: column;
+}
+
+.player .player-info h3 span:nth-child(2) {
+  font-size: 18px;
+}
+
+.players-cont .container {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.players-cont ul {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+footer {
+  color: #fff;
+  background-color: black;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+footer .container div:first-child {
+  margin: auto;
+  width: fit-content;
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+footer .container div:first-child span {
+  font-size: 2rem;
+}
+
+footer .container div:first-child img {
+  margin-right: 20px;
+}
+
+footer .container div:nth-child(2) {
+  text-align: center;
+}
+
+footer .container div:nth-child(2) h2 {
+  font-size: 1rem;
+}
+
+footer .container div:nth-child(2) .links {
+  list-style-type: none;
+  justify-content: center;
+  gap: 16px;
+  padding: 0;
+}
+
+footer .container div:nth-child(2) .links img {
+  width: 25px;
+}
+
+.next-matches {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.game {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 4px;
+  width: calc(50% - 20px);
+  box-sizing: border-box;
+}
+
+.game .game-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.game .game-heading img {
+  width: 30px;
+}
+
+.game img {
+  width: 60px;
+}
+
+.game .game-info {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.game .game-info div {
+  width: calc(100% / 3);
+  display: flex;
+  place-content: center;
+}
+
+.game .game-info .time {
+  color: #fff;
+  position: relative;
+  font-size: 1.2rem;
+  z-index: 5;
+}
+
+.game .game-info .time::before {
+  position: absolute;
+  content: "";
+  top: -5px;
+  left: -10px;
+  background: rgb(201, 36, 13);
+  width: calc(100% + 20px);
+  z-index: -1;
+  height: calc(100% + 10px);
+  transform: skew(-21deg);
+}
+
+.next-matches .games {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .game {
+    width: 100%;
+  }
+}
+
+.form .container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.form img {
+  width: 100%;
+  max-width: 250px;
+}
+
+.form form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 250px;
+  gap: 20px;
+}
+
+.form form input {
+  padding: 16px 10px;
+  outline: 0;
+  border: 0;
+}
+
+.form form input:not(:last-child) {
+  border-bottom: 1px solid rgba(143, 148, 152, 0.5);
+}
+
+.form form input[type="submit"] {
+  background-color: #cc3333;
+  border-radius: 2px;
+  color: #fff;
+}
+
+.form form input[type="submit"]:hover {
+  background: #a0090c;
+}
+
+.form .link {
+  line-height: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #c90c0f;
+  text-decoration: none;
+  font-weight: bold;
+}
